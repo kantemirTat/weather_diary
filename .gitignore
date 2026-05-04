@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+venv/
+.venv
+
+# IDE
+.vscode/
+.idea/
+
+# Project specific
+weather.json
+
+# OS
+.DS_Store
+Thumbs.db
